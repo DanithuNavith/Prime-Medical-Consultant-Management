@@ -1,0 +1,59 @@
+# Prime Medical Consultant Management System
+
+**Prime Medical** is a full-stack **Medical Center Management System** built as a SLIIT 2026 ISP (G10) project. It provides end-to-end clinic operations — from patient registration and appointment booking through clinical consultation, prescriptions, pharmacy dispensing, billing, and inventory management.
+
+## 🚀 Tech Stack
+
+| Layer | Technology |
+|---|---|
+| **Backend** | Java 17, Spring Boot 3.5, Spring Security, Spring Data JPA |
+| **Database** | MySQL 8.0 (H2 available for dev) |
+| **Auth** | JWT (jjwt 0.11.5) with access + refresh tokens |
+| **Frontend** | React 18 + Vite 5, React Router 6 |
+| **Styling** | Tailwind CSS 3.4 |
+| **State/Data** | TanStack React Query, Axios |
+| **Forms** | React Hook Form |
+| **Charts & Icons** | Recharts, Lucide React |
+| **Notifications** | Email (Gmail SMTP) + SMS (Notify.lk) |
+| **AI** | OpenAI / OpenRouter integration (assistant feature) |
+| **API Docs** | SpringDoc OpenAPI / Swagger UI |
+
+## 🌟 Key Features
+
+- ✅ **Consultation Management**: Complete clinical workflow with real-time SSE streaming for live updates between doctors and nurses. Includes clinical notes, vitals, and blood checkups.
+- ✅ **Appointment Booking**: Scheduling system with real-time availability, conflict prevention, and status tracking (Pending, Confirmed, Cancelled).
+- ✅ **Patient Management**: Secure records including demographics, allergies, emergency contacts, and complete medical history.
+- ✅ **Queue Management**: Real-time patient queue with priority levels (Normal, Urgent, Emergency).
+- ✅ **Pharmacy & Inventory**: Full medication inventory tracking, automated stock deduction on dispensing, supplier management, and low-stock alerts.
+- ✅ **Billing & Payments**: Integrated invoicing and payment processing with receipt generation.
+- ✅ **Notifications**: Automated email and SMS alerts for appointments, billing, and account changes.
+- ✅ **AI Medical Assistant**: Built-in AI chat for clinical reference and administrative help.
+
+## 🔐 Role-Based Access Control (RBAC)
+
+The system supports **6 user roles**, each with scoped access and dedicated UI workflows:
+
+| Role | Key Capabilities |
+|---|---|
+| **Admin / Owner** | Staff management, analytics, system settings |
+| **Doctor** | Consultations, prescriptions, appointments, patient management |
+| **Nurse** | Patient vitals, queue management, consultations (view) |
+| **Receptionist** | Patient registration, appointments, queue, billing |
+| **Pharmacist** | Prescription dispensing, inventory management |
+| **Patient** | Appointment booking, billing (view), profile |
+
+---
+
+## 💻 Local Setup Guide
+
+### Prerequisites
+* Java 17
+* Maven 3.8+
+* Node.js 18+
+* MySQL 8.0
+
+### 1. Database Setup
+
+1. Start MySQL:
+```bash
+mysql -u root -p
